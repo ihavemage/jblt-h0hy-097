@@ -1,0 +1,35 @@
+# Secrets
+.env
+*.json
+!package.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# State
+state.json
+state_backup.json
+cabal_wallets.json
+watched_wallets.json
+generated_cards.json
+bai_credentials.json
+
+# Logs
+*.log
+/tmp/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Browser profiles
+.agent/
+browser-profile*/
